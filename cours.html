@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cours, Anatole Gallouet</title>
+  <meta name="description" content="Supports de cours, TD et TP d'Anatole Gallouet, Université Savoie Mont Blanc.">
+  <!-- Cache la page à Google : supprimer cette ligne quand les vrais cours sont prêts. -->
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="fancyui/fancyui.css">
+  <script src="fancyui/fancyui.js" defer></script>
+</head>
+<body>
+
+<aside>
+  <img src="files/profile.jpg" alt="Anatole Gallouet jongle au-dessus de Grenoble au crépuscule">
+  <h1>Anatole Gallouet</h1>
+  <p>Supports de cours.<br>LISTIC, Université Savoie Mont Blanc</p>
+  <p class="pages">
+    <a href="index.html">Accueil</a>
+    <a href="cours.html">Cours</a>
+  </p>
+  <!-- Le menu se remplit tout seul avec les titres <h2> de la page. -->
+  <div id="menu"></div>
+</aside>
+
+<main>
+
+  <!-- ===== DÉBUT D'UN COURS : copier d'ici... ===== -->
+  <section>
+    <h2>Exemple : Analyse</h2>
+    <p>Licence 2, semestre 2. Ce cours est un exemple à remplacer.</p>
+    <p>Une suite $(u_n)$ converge vers $\ell \in \mathbb{R}$ si</p>
+    $$\forall \varepsilon > 0, \ \exists N \in \mathbb{N}, \ \forall n \geq N, \quad |u_n - \ell| \leq \varepsilon.$$
+
+    <article>
+      <p class="date">Cours</p>
+      <h3>Chapitre 1 : suites numériques</h3>
+      <a href="files/exemple.pdf">Polycopié</a>
+      <a href="files/exemple.pdf">Diapos</a>
+    </article>
+
+    <article>
+      <p class="date">TD</p>
+      <h3>Feuille 1</h3>
+      <p>Montrer que la suite $u_n = \left(1 + \frac{1}{n}\right)^n$ converge vers $e$.</p>
+      <a href="files/exemple.pdf">Sujet</a>
+      <a href="files/exemple.pdf">Corrigé</a>
+    </article>
+  </section>
+  <!-- ===== ...jusqu'ici : FIN D'UN COURS ===== -->
+
+  <section>
+    <h2>Exemple : Algorithmique</h2>
+    <p>Licence 1, semestre 1. Une liste et un tableau marchent aussi :</p>
+    <ul>
+      <li>Apporter un ordinateur portable</li>
+      <li>Installer Python avant le premier TP</li>
+    </ul>
+    <table>
+      <tr><th>Séance</th><th>Thème</th><th>Document</th></tr>
+      <tr><td>1</td><td>Boucles</td><td><a href="files/exemple.pdf">TP 1</a></td></tr>
+      <tr><td>2</td><td>Tris</td><td><a href="files/exemple.pdf">TP 2</a></td></tr>
+    </table>
+  </section>
+
+  <footer>© 2026 Anatole Gallouet</footer>
+
+</main>
+
+</body>
+</html>
