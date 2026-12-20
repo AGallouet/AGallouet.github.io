@@ -77,6 +77,14 @@ $$W_2^2(\mu, \nu) = \min_{\gamma \in \Pi(\mu, \nu)} \int |x - y|^2 \, d\gamma(x,
 Copier un bloc `<article>` de `index.html` et changer le texte. La ligne
 `<p class="date">` est facultative.
 
+## Changer la photo
+
+La photo existe en deux formats : `files/profile.webp`, plus léger, et
+`files/profile.jpg` pour les vieux navigateurs. Pour la changer, remplacer
+`files/profile.jpg`, puis dans `index.html` et `cours.html` supprimer la ligne
+qui commence par `<source srcset="files/profile.webp"`. Sinon l'ancienne photo
+reste affichée.
+
 ## En cas de problème
 
 Si la page s'affiche mal, une balise est sans doute mal fermée : chaque
