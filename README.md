@@ -1,4 +1,4 @@
-# Site d'Anatole Gallouet
+# Site d'Anatole Gallouët
 
 https://agallouet.github.io/
 
